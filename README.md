@@ -68,8 +68,6 @@ I build lightweight **web tools** and write **tech content** — mostly around *
 | :--- | :--- | :--- |
 | **Quickfever** | Tech guides — Android, Windows & streaming | [quickfever.com](https://quickfever.com) |
 | **Mimrot** | Web tools & digital content | [mimrot.com](https://mimrot.com) |
-| **ReadJoin** | Web tools & guides | [readjoin.com](https://readjoin.com) |
-| **Quicknol** | Web tools & resources | [quicknol.com](https://quicknol.com) |
 
 ---
 
